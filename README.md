@@ -199,7 +199,7 @@ python src/app/run_app.py
 
 ## 🎥 8. Vídeo de Apresentação
 
-O vídeo está disponível em:
+O vídeo está disponível em: youtube.com/watch?si=hgX-F9iHS35XwZ5N&v=A8yr_OpYI78&feature=youtu.be
 
 ---
 
